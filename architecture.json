@@ -1,0 +1,160 @@
+{
+  "book_id": "feminist_wave_epic_narrative_spiritual_seeking",
+  "title": "The Listening Shore",
+  "tagline": "A woman inherits a cottage, a secret journal, and a lineage of women who heard the sea speak.",
+  "target_words": 70000,
+  "actual_words": 67042,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Inherited Female Wisdom",
+    "Secular Pilgrimage & Place",
+    "The Sea as Archive and Oracle",
+    "Unlearning Domestic Silence"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Salt in Her Teeth",
+      "words": 2793
+    },
+    {
+      "ch": 2,
+      "title": "The Box Marked Sanctuary",
+      "words": 2793
+    },
+    {
+      "ch": 3,
+      "title": "Ghosts in the Beams",
+      "words": 2793
+    },
+    {
+      "ch": 4,
+      "title": "The Seaborn Circle",
+      "words": 2793
+    },
+    {
+      "ch": 5,
+      "title": "Marrow Listening",
+      "words": 2793
+    },
+    {
+      "ch": 6,
+      "title": "The Stone for the Weight",
+      "words": 2793
+    },
+    {
+      "ch": 7,
+      "title": "What the House Remembers",
+      "words": 2793
+    },
+    {
+      "ch": 8,
+      "title": "David's Reasonable Voice",
+      "words": 2793
+    },
+    {
+      "ch": 9,
+      "title": "Ruth of the Fierce Eyes",
+      "words": 2793
+    },
+    {
+      "ch": 10,
+      "title": "Agnes and the Lobster Pots",
+      "words": 2793
+    },
+    {
+      "ch": 11,
+      "title": "The Midnight Walk",
+      "words": 2793
+    },
+    {
+      "ch": 12,
+      "title": "Confession on the Rocks",
+      "words": 2793
+    },
+    {
+      "ch": 13,
+      "title": "The Fear of Vastness",
+      "words": 2793
+    },
+    {
+      "ch": 14,
+      "title": "Unburying Margaret",
+      "words": 2793
+    },
+    {
+      "ch": 15,
+      "title": "The First Rite",
+      "words": 2793
+    },
+    {
+      "ch": 16,
+      "title": "A Different Kind of Prayer",
+      "words": 2793
+    },
+    {
+      "ch": 17,
+      "title": "The Storm as Answer",
+      "words": 2793
+    },
+    {
+      "ch": 18,
+      "title": "Burning the Blueprint",
+      "words": 2793
+    },
+    {
+      "ch": 19,
+      "title": "Gathering the Circle Anew",
+      "words": 2793
+    },
+    {
+      "ch": 20,
+      "title": "Not a Coven, a Current",
+      "words": 2793
+    },
+    {
+      "ch": 21,
+      "title": "The Tide's Negotiation",
+      "words": 2793
+    },
+    {
+      "ch": 22,
+      "title": "Writing Her Own Entry",
+      "words": 2793
+    },
+    {
+      "ch": 23,
+      "title": "No Longer a Refugee",
+      "words": 2793
+    },
+    {
+      "ch": 24,
+      "title": "Anchored in the Roar",
+      "words": 2794
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a journal entry from the perspective of Ruth, the bookstore owner, describing the first time she met Margaret and saw the 'seeker' in her eyes.",
+      "Compose the letter Eleanor never sent to David, explaining her departure not as an act of leaving, but of returning to herself.",
+      "Describe a 'Listening' ritual performed by the Seaborn Circle from the perspective of the sea itself—the rocks, the water, the wind.",
+      "Create a monologue for Agnes, the old lobsterwoman, explaining how reading the tides taught her more about life than any scripture."
+    ],
+    "technical": [
+      "Build a 'Tide & Text' generator that pairs excerpts from Margaret's journal with real-time tidal data and weather conditions from the Maine coast, creating an immersive ambient reading experience.",
+      "Develop a 'Whispering Stones' interactive map of the novel's coastal setting, where users can click on locations (the cottage, The Salty Dog, a specific rock) to unlock audio fragments of wave sounds, dialogue, or journal entries."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Rachel Carson",
+      "Virginia Woolf",
+      "Clarissa Pinkola Estés",
+      "Annie Dillard"
+    ]
+  },
+  "cover_prompt": "A woman stands at the threshold of a weathered seaside cottage, her hand resting on the sun-warmed stone as she gazes inland, her expression one of profound listening rather than looking, the wind catching her hair and simple dress, [Detailed Scene & Context: behind her, the vast, restless sea glimmers under a shifting sky, and in her other hand, she holds a worn, leather-bound journal, its pages fluttering slightly, while the garden path is lined with subtle, spectral impressions of women from other eras, all facing the water in silent communion], [Artistic Style & Medium: in the atmospheric, textured, and emotionally resonant style of Anna Ancher and the poetic realism of Vilhelm Hammershøi, rendered in matte oil paints with subtle impasto and delicate glazes], [Composition & Camera: book cover framing, a centered but dynamic composition where the cottage anchors the left side and the sea expands to the right, a medium shot from a low angle emphasizing the woman's stature against the horizon], [Lighting & Color Palette: dramatic chiaroscuro lighting with a soft, diffused glow emanating from the unseen sky, a palette of soft slate grays, muted seafoam greens, weathered wood browns, and the deep, archival blue of the ocean, with a single highlight of warm parchment yellow from the journal's pages], masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
